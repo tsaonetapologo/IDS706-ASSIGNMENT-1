@@ -29,3 +29,9 @@ jobs:
 
       - name: Run tests in Docker
         run: make docker-test
+
+      - name: Lint code
+        run: make lint
+
+      - name: Format code
+        run: make format

@@ -31,3 +31,8 @@ clean:
 	rm -rf __pycache__
 	rm -rf .pytest_cache
 	
+format:
+	python -m black src tests
+	
+lint :
+	python -m flake8 src tests
